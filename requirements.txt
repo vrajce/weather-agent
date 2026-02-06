@@ -1,0 +1,12 @@
+langgraph
+openai
+streamlit
+requests
+astral
+pydantic
+pytz
+timezonefinder
+duckduckgo-search
+python-dotenv
+langchain-community
+ddgs
